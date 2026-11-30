@@ -378,7 +378,7 @@ const rawProjects = [
             "Zod"
         ],
         type: "web",
-        preview: "https://ayoub-store.vercel.app/", // Mets ton lien Vercel si dispo
+        preview: "https://ayoub-store-three.vercel.app/", // Mets ton lien Vercel si dispo
         code: "#", // Mets ton GitHub si dispo
     },
     {
