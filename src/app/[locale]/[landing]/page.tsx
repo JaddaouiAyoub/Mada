@@ -12,7 +12,7 @@ import { breadcrumbSchema } from '@/lib/schema';
 import { getProjectsBySlugs } from '@/data/projects';
 
 const LANDING_PROJECTS: Record<SeoSlug, string[]> = {
-  'developpeur-fullstack-maroc': ['syndicflow', 'rentflow', 'driveflow', 'centerhub'],
+  'developpeur-fullstack-maroc': ['registre-clinique-dentaire', 'syndicflow', 'rentflow', 'driveflow'],
   'developpement-mobile-maroc': ['tawziiflow', 'covoiturage-intervilles', 'liftmosque', 'mada-scanner'],
   'developpeur-casablanca': ['velvet-beauty-casablanca', 'smilecare-dental-clinic', 'oud-essence-maroc', 'luna-chic-boutique'],
   'ayoub-jaddaoui': ['syndicflow', 'powergym', 'tawziiflow', 'riad-al-andalous'],

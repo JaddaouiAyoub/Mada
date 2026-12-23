@@ -26,7 +26,9 @@ const TYPE_LABEL: Record<string, string> = {
 
 function shortDescription(desc: string) {
   if (desc.length <= 158) return desc;
-  return desc.slice(0, 155).replace(/\s+\S*$/, '') + '…';
+  const cut = desc.slice(0, 155).replace(/\s+\S*$/, '');
+  // A cut that lands on a full sentence needs no ellipsis.
+  return /[.!?]$/.test(cut) ? cut : cut.replace(/[\s,;:]+$/, '') + '…';
 }
 
 export async function generateMetadata({

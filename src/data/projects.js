@@ -27,8 +27,33 @@ import gymFlow from '../assets/gymFlow.png';
 import agrimada from '../assets/agrimada.png';
 import darMarrakech from '../assets/darMarrakech.png';
 import socialMediaPortfolio from '../assets/socialMediaPortfolio.png';
+import registreClinique from '../assets/registreClinique.png';
 
 const rawProjects = [
+    {
+        title: "Registre Clinique Dentaire",
+        category: "Logiciel SaaS de Gestion de Cabinet Dentaire",
+        img: registreClinique,
+        desc: "Logiciel SaaS de gestion de cabinet dentaire au Maroc : dossiers patients, rendez-vous, consultations, paiements et reçus en MAD, en français et en arabe. L'application couvre tout le parcours du patient : la secrétaire planifie le rendez-vous sur des créneaux libres, saisit la consultation à partir du catalogue de soins (prix figés, dents en notation FDI), le dentiste la valide, puis la secrétaire encaisse en une ou plusieurs fois et imprime un reçu numéroté. Elle gère trois rôles (Administrateur, Dentiste, Secrétaire) avec des permissions vérifiées côté serveur et des données médicales visibles du seul dentiste. Elle comprend des tableaux de bord par rôle, des rapports d'activité (encaissements, taux d'absence, soins les plus facturés), un historique complet de chaque dossier sans aucune suppression de données, un journal d'audit et une visite guidée à la première connexion. Interface trilingue Français, Arabe (RTL) et Anglais, entièrement responsive, sécurisée (Argon2id, verrouillage des comptes, sessions hachées) et couverte par des tests d'intégration et de bout en bout.",
+        tech: [
+            "Next.js 16",
+            "React 19",
+            "TypeScript",
+            "PostgreSQL",
+            "Prisma",
+            "Tailwind CSS",
+            "shadcn/ui",
+            "next-intl",
+            "Zod",
+            "TanStack Table",
+            "Argon2",
+            "Vitest",
+            "Playwright"
+        ],
+        type: "saas",
+        preview: "https://jaddaouiayoub.github.io/Cabinet-Dentaire/",
+        code: "#",
+    },
     {
         title: "Dar Marrakech",
         category: "Site Web Premium pour Restaurant Marocain",
