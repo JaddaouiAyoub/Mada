@@ -512,7 +512,7 @@ const rawProjects = [
         desc: "Numérisation de documents avec détection de bords, filtres d'amélioration et conversion PDF instantanée.",
         tech: ["Flutter"],
         type: "mobile",
-        preview: null,
+        preview: "https://play.google.com/store/apps/details?id=com.docscanner.doc_scanner&pcampaignid=web_share",
         code: "#",
     },
 
