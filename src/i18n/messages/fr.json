@@ -2,11 +2,11 @@
   "meta": {
     "home": {
       "title": "Ayoub Jaddaoui — Développeur Full Stack | Casablanca, Maroc",
-      "description": "Ayoub Jaddaoui (Jaddaoui Ayoub) — Développeur Full Stack à Casa. Création de sites web premium, applications mobiles iOS/Android, plateformes SaaS. Expert Next.js, React & Flutter."
+      "description": "Ayoub Jaddaoui (Jaddaoui Ayoub) — Développeur Full Stack à Casa. Création de sites web premium, applications mobiles iOS/Android, plateformes SaaS avec Next.js, React, Angular, Spring Boot & Flutter."
     },
     "about": {
       "title": "À Propos — Ayoub Jaddaoui, Développeur Full Stack",
-      "description": "Développeur Full Stack passionné basé à Casablanca. Découvrez mon parcours, mes projets et mon expertise technique."
+      "description": "Développeur Full Stack motivé, basé à Casablanca. Je prends en charge vos projets de bout en bout. Découvrez qui je suis et les technologies que j'utilise."
     },
     "blog": {
       "title": "Blog — Développement Web & Mobile | Ayoub Jaddaoui",
@@ -23,7 +23,7 @@
       },
       "developpeur-casablanca": {
         "title": "Développeur Casa — Freelance Web & Mobile | Ayoub Jaddaoui",
-        "description": "Développeur Casa (Casablanca). Ayoub Jaddaoui, expert Full Stack (Next.js, React, Flutter) pour la création de vos sites web, applications mobiles et solutions SaaS."
+        "description": "Développeur Casa (Casablanca). Ayoub Jaddaoui, développeur Full Stack (Next.js, React, Flutter) pour la création de vos sites web, applications mobiles et solutions SaaS."
       },
       "ayoub-jaddaoui": {
         "title": "Jaddaoui Ayoub — Développeur Full Stack & Freelance",
@@ -173,37 +173,20 @@
     "badge": "Développeur Full Stack & Freelance",
     "title": "Bonjour, je suis",
     "name": "Ayoub Jaddaoui",
-    "subtitle": "Développeur Full Stack passionné basé à Casablanca, spécialisé dans la création d'expériences web et mobiles premium pour les entreprises ambitieuses.",
+    "subtitle": "Motivé par les projets concrets, je vous accompagne de l'idée à la mise en ligne.",
     "statsProjects": "Projets Livrés",
-    "statsSatisfaction": "Satisfaction Client",
     "expertiseTitle": "Stack Technique",
-    "journeyTitle": "Mon Parcours",
-    "journey": [
-      {
-        "year": "2020",
-        "title": "Début du parcours",
-        "desc": "Premiers pas en développement web avec HTML, CSS, JavaScript. Passion immédiate pour la création d'interfaces modernes."
-      },
-      {
-        "year": "2021",
-        "title": "Full Stack Developer",
-        "desc": "Maîtrise de React, Node.js et des bases de données. Premiers projets freelance pour des clients marocains."
-      },
-      {
-        "year": "2022",
-        "title": "Mobile & SaaS",
-        "desc": "Extension vers Flutter et le développement mobile. Conception de premières plateformes SaaS multi-rôles."
-      },
-      {
-        "year": "2023",
-        "title": "Expert Freelance",
-        "desc": "Projets à grande échelle pour des clients nationaux et internationaux. Spécialisation Next.js & Flutter."
-      },
-      {
-        "year": "2024–2026",
-        "title": "Référence Régionale",
-        "desc": "Reconnu comme expert de confiance au Maroc. Architecture Next.js, SEO-dominant, solutions enterprise."
-      }
+    "stackCategories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "mobile": "Mobile",
+      "database": "Bases de données"
+    },
+    "bioTitle": "Qui suis-je ?",
+    "bio": [
+      "Je suis Ayoub, développeur Full Stack basé à Casablanca. Ce qui me motive, c'est de partir d'une idée ou d'un besoin concret et d'en faire un produit utile, que les gens utilisent vraiment.",
+      "J'aime prendre un projet en main de bout en bout : comprendre le besoin, concevoir la solution, développer l'interface et le back-end, mettre en ligne, puis assurer le suivi. Vous avez un seul interlocuteur, du premier échange à la livraison.",
+      "Je travaille avec Next.js, React et Angular côté interface, Spring Boot et Node.js côté serveur, et Flutter pour le mobile. Je m'adapte aux besoins de chaque projet, et chacun est pour moi une occasion d'apprendre et de progresser."
     ],
     "ctaTitle": "Prêt à démarrer votre projet ?",
     "ctaDesc": "Contactez-moi via WhatsApp ou email pour discuter de votre projet.",

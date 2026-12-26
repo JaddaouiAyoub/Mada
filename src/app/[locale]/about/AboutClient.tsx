@@ -8,29 +8,52 @@ const WHATSAPP_URL = 'https://wa.me/212700547163?text=Bonjour%2C%20je%20souhaite
 const EMAIL = 'jaddaouiayoub02@gmail.com';
 
 const TECH_STACK = [
-  { name: 'Next.js', color: '#000' },
-  { name: 'React 19', color: '#61dafb' },
-  { name: 'TypeScript', color: '#3178c6' },
-  { name: 'Flutter', color: '#54C5F8' },
-  { name: 'Dart', color: '#0175C2' },
-  { name: 'Node.js', color: '#68A063' },
-  { name: 'PostgreSQL', color: '#336791' },
-  { name: 'Prisma', color: '#2D3748' },
-  { name: 'Tailwind CSS', color: '#38BDF8' },
-  { name: 'Framer Motion', color: '#BB4BE1' },
-  { name: 'NextAuth.js', color: '#6366F1' },
-  { name: 'MongoDB', color: '#4DB33D' },
+  {
+    category: 'frontend',
+    items: [
+      { name: 'Next.js', color: '#000' },
+      { name: 'React 19', color: '#61dafb' },
+      { name: 'Angular', color: '#DD0031' },
+      { name: 'TypeScript', color: '#3178c6' },
+      { name: 'Tailwind CSS', color: '#38BDF8' },
+      { name: 'Framer Motion', color: '#BB4BE1' },
+    ],
+  },
+  {
+    category: 'backend',
+    items: [
+      { name: 'Spring Boot', color: '#6DB33F' },
+      { name: 'Java', color: '#E76F00' },
+      { name: 'Node.js', color: '#68A063' },
+      { name: 'Express', color: '#64748B' },
+      { name: 'Python / FastAPI', color: '#009688' },
+      { name: 'Keycloak', color: '#4D9FD6' },
+      { name: 'NextAuth.js', color: '#6366F1' },
+    ],
+  },
+  {
+    category: 'mobile',
+    items: [
+      { name: 'Flutter', color: '#54C5F8' },
+      { name: 'Dart', color: '#0175C2' },
+    ],
+  },
+  {
+    category: 'database',
+    items: [
+      { name: 'PostgreSQL', color: '#336791' },
+      { name: 'MySQL', color: '#4479A1' },
+      { name: 'MongoDB', color: '#4DB33D' },
+      { name: 'Firebase', color: '#F59E0B' },
+      { name: 'Prisma', color: '#2D3748' },
+    ],
+  },
 ];
 
 export default function AboutClient({ locale }: { locale: string }) {
   const { t } = useLanguage();
 
-  const stats = [
-    { value: '20+', label: t('about.statsProjects') },
-    { value: '100%', label: t('about.statsSatisfaction') },
-  ];
-
-  const journey = (t('about.journey') as unknown as Array<{ year: string; title: string; desc: string }>);
+  const bio = t('about.bio') as unknown as string[];
 
   return (
     <div className="min-h-screen">
@@ -75,14 +98,35 @@ export default function AboutClient({ locale }: { locale: string }) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="mt-14 mx-auto max-w-md grid grid-cols-2 gap-6"
+            className="mt-14 mx-auto max-w-[13rem]"
           >
-            {stats.map((s, i) => (
-              <div key={i} className="glass rounded-2xl p-5 text-center border-main">
-                <div className="text-3xl font-black text-accent mb-1">{s.value}</div>
-                <div className="text-xs font-bold text-muted uppercase tracking-widest">{s.label}</div>
-              </div>
-            ))}
+            <div className="glass rounded-2xl p-5 text-center border-main">
+              <div className="text-3xl font-black text-accent mb-1">20+</div>
+              <div className="text-xs font-bold text-muted uppercase tracking-widest">{t('about.statsProjects')}</div>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Bio */}
+      <section className="py-20">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <h2 className="font-display text-3xl font-bold text-strong text-center mb-10">
+              {t('about.bioTitle')}
+            </h2>
+            <div className="space-y-6">
+              {bio.map((paragraph, i) => (
+                <p key={i} className="text-lg text-strong font-medium opacity-80 leading-relaxed">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
           </motion.div>
         </div>
       </section>
@@ -100,64 +144,30 @@ export default function AboutClient({ locale }: { locale: string }) {
             {t('about.expertiseTitle')}
           </motion.h2>
 
-          <div className="flex flex-wrap justify-center gap-3">
-            {TECH_STACK.map((tech, i) => (
-              <motion.span
-                key={tech.name}
-                initial={{ opacity: 0, scale: 0.8 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: i * 0.05 }}
-                whileHover={{ scale: 1.08, y: -2 }}
-                className="px-4 py-2 rounded-xl glass text-sm font-bold border-main hover:border-accent/40 transition-all cursor-default"
-                style={{ color: tech.color }}
-              >
-                {tech.name}
-              </motion.span>
+          <div className="grid gap-6 md:grid-cols-2">
+            {TECH_STACK.map((group) => (
+              <div key={group.category} className="glass rounded-2xl p-6 border-main">
+                <h3 className="text-sm font-bold text-accent mb-4">
+                  {t(`about.stackCategories.${group.category}`)}
+                </h3>
+                <div className="flex flex-wrap gap-3">
+                  {group.items.map((tech, i) => (
+                    <motion.span
+                      key={tech.name}
+                      initial={{ opacity: 0, scale: 0.8 }}
+                      whileInView={{ opacity: 1, scale: 1 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.4, delay: i * 0.05 }}
+                      whileHover={{ scale: 1.08, y: -2 }}
+                      className="px-4 py-2 rounded-xl glass text-sm font-bold border-main hover:border-accent/40 transition-all cursor-default"
+                      style={{ color: tech.color }}
+                    >
+                      {tech.name}
+                    </motion.span>
+                  ))}
+                </div>
+              </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Journey Timeline */}
-      <section className="py-20">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="font-display text-3xl font-bold text-strong text-center mb-16"
-          >
-            {t('about.journeyTitle')}
-          </motion.h2>
-
-          <div className="relative">
-            {/* Vertical line */}
-            <div className="absolute left-6 top-0 bottom-0 w-px bg-gradient-to-b from-accent via-blue-400 to-transparent" />
-
-            <div className="space-y-10">
-              {journey.map((item, i) => (
-                <motion.div
-                  key={item.year}
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.6, delay: i * 0.1 }}
-                  className="flex gap-8 items-start"
-                >
-                  {/* Dot */}
-                  <div className="relative flex-shrink-0 w-12 h-12 rounded-full bg-accent/10 border-2 border-accent flex items-center justify-center z-10">
-                    <span className="text-[10px] font-black text-accent">{item.year.split('–')[0].slice(-2)}</span>
-                  </div>
-                  <div className="glass rounded-2xl p-6 flex-1 border-main">
-                    <div className="text-xs font-bold text-accent uppercase tracking-widest mb-1">{item.year}</div>
-                    <h3 className="text-lg font-bold text-strong mb-2">{item.title}</h3>
-                    <p className="text-sm text-strong font-medium opacity-75 leading-relaxed">{item.desc}</p>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
           </div>
         </div>
       </section>
