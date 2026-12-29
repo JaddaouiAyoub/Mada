@@ -28,8 +28,31 @@ import agrimada from '../assets/agrimada.png';
 import darMarrakech from '../assets/darMarrakech.png';
 import socialMediaPortfolio from '../assets/socialMediaPortfolio.png';
 import registreClinique from '../assets/registreClinique.png';
+import photoMatch from '../assets/photoMatch.png';
 
 const rawProjects = [
+    {
+        title: "PhotoMatch",
+        category: "Application SaaS de Photos d'Événements par Selfie",
+        img: photoMatch,
+        desc: "Application web qui permet aux invités d'un événement de retrouver leurs photos grâce à un simple selfie, par reconnaissance faciale. Le photographe crée son événement, importe ses photos et partage un lien ou un QR code. Chaque invité ouvre le lien sans rien installer, donne son accord, prend un selfie et voit les photos où il apparaît, à télécharger une par une ou toutes ensemble dans un fichier ZIP. Le photographe dispose d'un espace sécurisé avec tableau de bord, suivi de l'analyse des visages et contrôle du partage : le lien peut être changé ou désactivé à tout moment. Les photos sont stockées dans un espace privé et le selfie n'est jamais enregistré. L'interface est entièrement responsive, pensée d'abord pour le mobile.",
+        tech: [
+            "Next.js 16",
+            "React 19",
+            "TypeScript",
+            "FastAPI",
+            "Python",
+            "Reconnaissance faciale",
+            "PostgreSQL",
+            "Supabase Storage",
+            "Better Auth",
+            "Tailwind CSS",
+            "Docker"
+        ],
+        type: "saas",
+        preview: "https://jaddaouiayoub.github.io/PhotoMatch/",
+        code: null,
+    },
     {
         title: "Registre Clinique Dentaire",
         category: "Logiciel SaaS de Gestion de Cabinet Dentaire",
